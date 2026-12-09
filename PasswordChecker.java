@@ -64,6 +64,10 @@ public class PasswordChecker {
         // Result
         String result;
         if (score <= 2) {
+
+
+
+            
             result = "Weak";
         } else if (score <= 4) {
             result = "Medium";
